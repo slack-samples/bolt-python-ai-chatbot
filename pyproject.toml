@@ -3,7 +3,7 @@ name = "bolt-python-ai-chatbot"
 version = "0.0.0"
 requires-python = ">=3.10"
 dependencies = [
-    "slack-bolt==1.30.0",
+    "slack-bolt==1.31.0",
     "slack-cli-hooks==0.3.0",
     "openai==3.59.0",
     "anthropic==2.14.0",
