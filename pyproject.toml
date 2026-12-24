@@ -6,7 +6,7 @@ dependencies = [
     "slack-bolt==1.31.2",
     "slack-cli-hooks==0.4.1",
     "openai==3.70.0",
-    "anthropic==2.21.0",
+    "anthropic==2.22.0",
     "google-genai==2.33.0",
 ]
 
